@@ -1,0 +1,32 @@
+:root{--wine:#5a0f1e;--soft:#8d3b48;--olive:#6f7448;--sage:#a9b39a;--ivory:#f7f0e3;--y:0px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font:1.1rem/1.6 'Cormorant Garamond',Georgia,serif;color:#3b1a1f;background:var(--ivory) repeating-linear-gradient(45deg,#0000 0 3px,#8a6a4008 3px 4px);overflow-x:clip;text-align:center}
+.locked{overflow:hidden}
+main{max-width:520px;margin:auto;background:var(--ivory);box-shadow:0 0 40px #3b1a1f30;overflow:clip}
+h1,h2,h3{font-weight:400;line-height:1.15;overflow-wrap:anywhere}h1{font-size:clamp(2.8rem,13vw,4rem)}h2{font-size:2.2rem;margin-bottom:1rem}h3{font-size:1.7rem}
+section{position:relative;padding:3.5rem 1.5rem}
+section+section::before{content:"";position:absolute;left:0;right:0;top:-11px;height:12px;background:inherit;clip-path:polygon(0 100%,0 50%,8% 20%,17% 70%,29% 10%,41% 65%,53% 25%,66% 75%,78% 15%,90% 60%,100% 30%,100% 100%)}
+.paper{background-color:var(--ivory)}.wine{background:var(--wine);color:var(--ivory)}
+.photo{min-height:90svh;display:flex;align-items:flex-end;justify-content:center;padding:3rem 1rem;color:#fff;background:linear-gradient(#0000 40%,var(--wine)),var(--img,none) center/cover,var(--olive)}
+.photo.empty::after{content:"[Foto pasangan]";position:absolute;margin-bottom:-1.8rem;font-size:.9rem}
+.frame{position:relative;min-height:0;aspect-ratio:4/5;margin-bottom:1.2rem;border:8px solid #fff}
+#cover{position:fixed;inset:0;z-index:20;display:flex;flex-direction:column;gap:1.3rem;align-items:center;justify-content:center;background:var(--wine);color:var(--ivory);transition:transform .9s,visibility .9s;overflow:auto}
+#cover h2{font-size:3.5rem;animation:in 1.4s both}#cover.gone{transform:translateY(-100%);visibility:hidden}
+.rose{position:absolute;width:190px;pointer-events:none}.r1{top:-35px;left:-45px}.r2{bottom:-35px;right:-45px;rotate:180deg}
+.side{width:110px;right:-35px;top:5px;translate:0 calc(var(--y)*-.04)}
+button,.btn{font:inherit;cursor:pointer;background:var(--olive);color:#fff;border:0;border-radius:99px;padding:.7rem 1.5rem;text-decoration:none;display:inline-block}
+:focus-visible{outline:3px solid var(--sage);outline-offset:2px}
+#music{position:fixed;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:10;font-size:.95rem}
+#toast{position:fixed;left:1rem;right:1rem;bottom:5rem;z-index:30;background:#2b0a10;color:#fff;padding:.7rem;border-radius:8px;opacity:0;pointer-events:none;transition:.3s}#toast.on{opacity:1}
+#count{display:grid;grid-template-columns:repeat(4,1fr);margin-top:1.5rem;border-block:1px solid var(--sage)}#count div{padding:.8rem 0}#count b{display:block;font-size:2rem;color:var(--wine)}
+.amp{font-size:3rem;color:var(--sage)}ol{list-style:none;margin-top:1.5rem}li{border-top:1px solid #a9b39a66;padding:1rem}
+iframe{width:100%;height:260px;border:0;margin:1rem 0}
+.swatch{display:flex;justify-content:center;gap:.7rem;margin-top:1rem}.swatch i{width:34px;height:34px;border-radius:50%;background:var(--wine)}.swatch i:nth-child(2){background:var(--soft)}.swatch i:nth-child(3){background:var(--olive)}.swatch i:nth-child(4){background:var(--sage)}.swatch i:nth-child(5){background:#e4d6c1}
+#gallery{display:grid;grid-template-columns:1fr 1fr;gap:8px}#gallery>*{width:100%;aspect-ratio:3/4;object-fit:cover;display:grid;place-items:center;border:1px solid var(--sage)}
+form{display:grid;gap:.9rem;text-align:left}input,select,textarea{display:block;width:100%;font:inherit;padding:.6rem;border:1px solid var(--sage);border-radius:6px;background:#fffdf8;color:#3b1a1f}
+#wishes{list-style:none;text-align:left;max-height:300px;overflow:auto;overflow-wrap:anywhere}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}.reveal.show{opacity:1;transform:none}
+#petals{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}#petals i{position:absolute;top:-20px;width:11px;height:15px;border-radius:80% 0;background:var(--soft);opacity:.45;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(50px,110vh) rotate(420deg)}}@keyframes in{from{opacity:0;transform:translateY(20px)}}
+@media(min-width:768px){body{font-size:1.2rem}main{max-width:620px;margin-block:2rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
