@@ -1,0 +1,21 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Undangan Pernikahan Raul &amp; Ena</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body class="locked">
+<div id="cover"><img class="rose r1" src="assets/rose.svg" alt=""><img class="rose r2" src="assets/rose.svg" alt="">
+<p>Undangan Pernikahan</p><h2 data-k="pasangan"></h2><p>Kepada Yth.<br><b id="guest">Tamu Undangan</b></p><button id="open">Buka undangan</button></div>
+<div id="petals" aria-hidden="true"></div><button id="music" aria-pressed="false">♫ Putar musik</button><audio id="audio" loop preload="none"></audio><div id="toast" role="status"></div>
+<main>
+<header class="hero photo" data-photo="hero"><div><p>Kami menikah</p><h1 data-k="pasangan"></h1><p data-k="tanggalTeks"></p></div></header>
+<section class="paper reveal"><h2>Menuju hari bahagia</h2><p>Dengan penuh syukur, kami mengundang Anda untuk hadir dan memberikan doa restu.</p><div id="count"></div></section>
+<section class="wine reveal"><h2>Kedua mempelai</h2><h3 data-k="pria"></h3><p>Putra dari Bapak <span data-k="ayahPria"></span> &amp; Ibu <span data-k="ibuPria"></span></p><p class="amp">&amp;</p><h3 data-k="wanita"></h3><p>Putri dari Bapak <span data-k="ayahWanita"></span> &amp; Ibu <span data-k="ibuWanita"></span></p></section>
+<section class="paper reveal"><img class="rose side" src="assets/rose.svg" alt=""><h2>Cerita kami</h2><div class="frame photo" data-photo="story"></div><p data-k="cerita"></p></section>
+<section class="wine reveal"><h2>Rangkaian acara</h2><p data-k="tanggalTeks"></p><ol><li><time data-k="akad"></time><h3>Akad nikah</h3></li><li><time data-k="resepsi"></time><h3>Resepsi</h3></li></ol></section>
+<section class="paper reveal"><h2>Lokasi</h2><h3 data-k="tempat"></h3><p data-k="alamat"></p><iframe id="map" loading="lazy" title="Peta lokasi"></iframe><a class="btn" id="mapLink" target="_blank" rel="noopener">Buka di Google Maps</a></section>
+<section class="paper reveal"><h2>Dress code</h2><p data-k="dresscode"></p><div class="swatch"><i></i><i></i><i></i><i></i><i></i></div></section>
+<section class="wine reveal"><h2>Galeri</h2><div id="gallery"></div></section>
+<section class="paper reveal"><h2>Konfirmasi kehadiran</h2><form id="rsvp"><label>Nama<input name="nama" required></label><label>Kehadiran<select name="hadir"><option>Hadir</option><option>Tidak hadir</option><option>Masih ragu</option></select></label><label>Jumlah tamu<input name="jumlah" type="number" min="1" max="5" value="1"></label><button>Kirim lewat WhatsApp</button></form></section>
+<section class="wine reveal"><h2>Ucapan &amp; doa</h2><form id="wish"><label>Nama<input name="nama" required maxlength="60"></label><label>Ucapan<textarea name="pesan" required maxlength="300"></textarea></label><button>Simpan ucapan</button></form><p><small>Ucapan hanya tersimpan di perangkat ini.</small></p><ul id="wishes"></ul></section>
+<section class="paper reveal"><h2>Amplop digital</h2><p>Penerima: <b data-k="penerima"></b><br>Rekening: <b data-k="rekening"></b></p><button id="copy">Salin nomor rekening</button></section>
+<footer class="photo" data-photo="closing"><div><p>Sampai bertemu di hari bahagia kami</p><h2 data-k="pasangan"></h2><p data-k="tanggalTeks"></p></div></footer>
+</main><script src="js/config.js"></script><script src="js/main.js"></script></body></html>
