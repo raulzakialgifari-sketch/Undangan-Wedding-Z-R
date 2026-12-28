@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#4b111b">
+  <title>Undangan Pernikahan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <button class="admin-toggle" id="adminToggle" type="button">⚙ Atur Undangan</button>
+  <main class="invitation">
+    <section class="hero panel" id="home">
+      <div class="decor decor-top">✧　❀　✧</div>
+      <p class="eyebrow" id="introLine">THE WEDDING OF</p>
+      <div class="seal">R <span>&</span> Z</div>
+      <p class="eyebrow">TOGETHER WITH THEIR FAMILIES</p>
+      <h1><span id="brideName">Zaskia</span><i>&</i><span id="groomName">Raul</span></h1>
+      <p class="invite-copy">Dengan penuh rasa syukur, kami mengundang Anda<br>untuk hadir di hari bahagia pernikahan kami.</p>
+      <div class="date-block">
+        <span id="eventMonth">—</span>
+        <strong id="eventDay">00</strong>
+        <span id="eventYear">2026</span>
+      </div>
+      <p class="time-line" id="mainTime">Pukul 00.00 WIB</p>
+      <p class="venue-line" id="venueName">WISMA SINAR KASIH</p>
+      <p class="address-line" id="venueAddress">Cianjur, Jawa Barat</p>
+      <a class="pill-button" href="#details">BUKA UNDANGAN <span>›</span></a>
+      <div class="floral floral-left">✿<br>❧<br>✧</div>
+      <div class="floral floral-right">✧<br>❧<br>✿</div>
+    </section>
+
+    <section class="details panel" id="details">
+      <p class="eyebrow">SAVE THE DATE</p>
+      <h2>Wedding Details</h2>
+      <div class="gold-rule">✦</div>
+      <div class="event-list">
+        <article class="event-item"><span class="event-icon">◎</span><div><h3>Akad Nikah</h3><p id="akadTime">Pukul —</p><small id="akadPlace">Wisma Sinar Kasih</small></div></article>
+        <article class="event-item"><span class="event-icon">♧</span><div><h3>Resepsi</h3><p id="receptionTime">Pukul —</p><small id="receptionPlace">Wisma Sinar Kasih</small></div></article>
+        <article class="event-item"><span class="event-icon">✧</span><div><h3>Dress Code</h3><p id="dressCode">Nuansa earth tone</p><small>Dengan tetap nyaman dan sopan</small></div></article>
+      </div>
+      <p class="closing-quote">Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Anda berkenan hadir.</p>
+    </section>
+
+    <section class="rsvp panel" id="rsvp">
+      <p class="eyebrow">YOUR PRESENCE MEANS THE WORLD</p>
+      <h2>Kindly Respond</h2>
+      <div class="gold-rule">✦</div>
+      <p class="rsvp-deadline">Mohon konfirmasi kehadiran</p>
+      <form id="rsvpForm">
+        <input id="guestName" type="text" placeholder="Nama Anda" required>
+        <select id="attendance" required><option value="">Konfirmasi kehadiran</option><option>Hadir</option><option>Tidak dapat hadir</option></select>
+        <input id="guestCount" type="number" min="1" max="10" value="1" aria-label="Jumlah tamu">
+        <textarea id="guestMessage" rows="3" placeholder="Ucapan dan doa (opsional)"></textarea>
+        <button class="pill-button" type="submit">KIRIM RSVP <span>›</span></button>
+      </form>
+      <p class="form-note" id="rsvpNote">Form contoh ini menampilkan konfirmasi di perangkat. Untuk mengirim ke WhatsApp, lihat petunjuk di README.</p>
+    </section>
+
+    <section class="gift panel" id="gift">
+      <p class="eyebrow">A LITTLE GIFT, A LOT OF LOVE</p>
+      <h2>Wedding Gift</h2>
+      <div class="gold-rule">✦</div>
+      <p class="gift-copy">Doa restu Anda merupakan hadiah terindah bagi kami. Namun, apabila ingin mengirimkan tanda kasih, dapat melalui rekening berikut.</p>
+      <div class="bank-card">
+        <div class="bank-brand"><span class="bca-mark">BCA</span><span> BANK CENTRAL ASIA</span></div>
+        <p class="bank-label">NOMOR REKENING</p>
+        <strong id="bankAccountDisplay">Isi nomor rekening melalui Atur Undangan</strong>
+        <p class="bank-owner" id="bankOwnerDisplay">Nama pemilik rekening</p>
+        <button class="outline-button" id="copyAccount" type="button">SALIN NOMOR REKENING</button>
+        <p class="copy-feedback" id="copyFeedback" aria-live="polite"></p>
+      </div>
+      <p class="gift-thanks">Terima kasih atas doa dan tanda kasih yang diberikan.</p>
+    </section>
+
+    <section class="location panel" id="location">
+      <p class="eyebrow">WE WOULD LOVE TO SEE YOU</p>
+      <h2>Find Our Location</h2>
+      <div class="map-card"><div class="map-lines"></div><span class="map-pin">♥</span><span class="map-label" id="mapVenue">WISMA SINAR KASIH</span></div>
+      <p class="venue-line" id="locationName">WISMA SINAR KASIH</p>
+      <p class="address-line" id="locationAddress">Jl. Raya Pacet, Cianjur, Jawa Barat</p>
+      <a class="outline-button" id="mapsLink" href="https://maps.google.com" target="_blank" rel="noopener">BUKA GOOGLE MAPS ↗</a>
+      <div class="footer-flower">❀　✧　❀</div>
+      <p class="footer-note">With love, <span id="footerNames">Raul & Zaskia</span></p>
+    </section>
+  </main>
+
+  <dialog id="adminDialog" class="admin-dialog">
+    <form id="settingsForm" method="dialog">
+      <div class="admin-heading"><div><p class="eyebrow">PRIVATE SETTINGS</p><h2>Atur Undangan</h2></div><button class="close" type="button" id="closeAdmin">×</button></div>
+      <p class="admin-help">Ubah data di bawah, lalu tekan Simpan. Perubahan tersimpan di browser perangkat ini.</p>
+      <div class="form-grid">
+        <label>Nama mempelai wanita<input name="bride" placeholder="Nama mempelai wanita"></label>
+        <label>Nama mempelai pria<input name="groom" placeholder="Nama mempelai pria"></label>
+        <label>Tanggal acara<input name="date" type="date"></label>
+        <label>Jam utama<input name="time" placeholder="Contoh: 08.00 WIB"></label>
+        <label>Jam akad<input name="akad" placeholder="Contoh: 08.00 WIB"></label>
+        <label>Jam resepsi<input name="reception" placeholder="Contoh: 11.00–14.00 WIB"></label>
+        <label>Nama tempat<input name="venue" placeholder="Nama gedung/tempat"></label>
+        <label>Dress code<input name="dress" placeholder="Contoh: Burgundy / earth tone"></label>
+        <label class="full">Alamat lengkap<textarea name="address" rows="2"></textarea></label>
+        <label class="full">Link Google Maps<input name="maps" type="url" placeholder="https://maps.google.com/..."></label>
+        <label>Nama pemilik rekening BCA<input name="bankOwner" placeholder="Nama sesuai rekening"></label>
+        <label>Nomor rekening BCA<input name="bankAccount" inputmode="numeric" placeholder="Nomor rekening"></label>
+        <label class="full">Link foto utama (URL)<input name="photo" type="url" placeholder="Tempel URL foto jika sudah diunggah online"></label>
+        <label class="full">Link musik (URL MP3, opsional)<input name="music" type="url" placeholder="URL file MP3"></label>
+      </div>
+      <div class="admin-actions"><button type="button" class="outline-button" id="resetSettings">Pulihkan contoh</button><button type="submit" class="pill-button">SIMPAN PERUBAHAN</button></div>
+      <p class="admin-help">Catatan: pengaturan ini masih tersimpan lokal di browser. Untuk membuatnya bisa diedit dari semua perangkat, nanti kita sambungkan ke penyimpanan online.</p>
+    </form>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
